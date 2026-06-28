@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background: #09090b;
+  overscroll-behavior: none;
+}
+
+.safe-top    { padding-top: env(safe-area-inset-top);    }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+.input {
+  background: rgb(24 24 27);
+  border: 1px solid rgb(63 63 70);
+  border-radius: 2px;
+  padding: 0.5rem 0.75rem;
+  color: white;
+  font-size: 0.875rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.15s;
+  -webkit-appearance: none;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: rgb(161 161 170);
+}
+
+.input option,
+.input optgroup {
+  background: rgb(24 24 27);
+}
